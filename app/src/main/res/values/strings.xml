@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">Thmanyah - Ayman Issa</string>
+    
+    <!-- Error View -->
+    <string name="error_something_went_wrong">Something went wrong</string>
+    <string name="error_try_again">Try Again</string>
+    <string name="error_icon_description">Error</string>
+    
+    <!-- Home Screen -->
+    <string name="home_title">Thmanyah</string>
+    <string name="home_search_button_description">Search</string>
+    
+    <!-- Search Screen -->
+    <string name="search_title">Search</string>
+    <string name="search_back_button_description">Back</string>
+    <string name="search_placeholder">Search…</string>
+    <string name="search_icon_description">Search</string>
+    <string name="search_clear_button_description">Clear</string>
+    <string name="search_no_results">No results found for "%s"</string>
+    
+    <!-- Loading View -->
+    <string name="loading_text">Loading…</string>
+    
+    <!-- Section Header -->
+    <string name="section_arrow_description">Scroll to see more</string>
+    
+    <!-- Content Actions -->
+    <string name="content_play_button_description">Play</string>
+    <string name="content_more_options_description">More options</string>
+    <string name="content_add_to_queue_description">Add to queue</string>
+    
+    <!-- Error Messages -->
+    <string name="error_no_internet">No internet connection. Please check your network.</string>
+    <string name="error_server_error">Server error: %d. Please try again later.</string>
+    <string name="error_timeout">Request timed out. Please try again.</string>
+    <string name="error_search_failed">Search failed: %s</string>
+    <string name="error_unknown">Unknown error</string>
+    <string name="error_failed_to_load">Failed to load content: %s</string>
+</resources>
